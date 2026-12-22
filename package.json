@@ -1,0 +1,10 @@
+{
+  "name": "basische-rezepte",
+  "private": true,
+  "description": "Crawler für basische Rezepte: Titel, Hauptzutaten, Dauer und Link als rezepte.json",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test",
+    "crawl": "node crawler/crawl.js"
+  }
+}

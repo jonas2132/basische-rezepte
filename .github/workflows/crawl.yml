@@ -1,0 +1,38 @@
+name: Rezepte aktualisieren
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # täglich 03:00 UTC = 04:00 Winterzeit / 05:00 Sommerzeit
+  workflow_dispatch:       # zusätzlich per Hand unter "Actions" startbar
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tests
+        run: npm test
+      - name: Seiten lesen
+        run: node crawler/crawl.js
+      - name: Änderungen speichern
+        run: |
+          if [ -z "$(git status --porcelain -- rezepte.json verworfen.json archiv.json)" ]; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rezepte.json verworfen.json archiv.json
+          git commit -m "Rezepte aktualisiert"
+          git push

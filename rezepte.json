@@ -1,0 +1,977 @@
+{
+ "version": 1,
+ "stand": "2026-12-22T11:14:04.604Z",
+ "anzahl": 66,
+ "rezepte": [
+  {
+   "id": "010cf08a",
+   "titel": "Sommerrollen",
+   "minuten": 75,
+   "zutaten": [
+    "Knoblauchzehe",
+    "Salatgurke",
+    "Karotte",
+    "Frühlingszwiebeln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/vegane-sommerrollen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "0e46e9ab",
+   "titel": "Kichererbsensalat",
+   "minuten": null,
+   "zutaten": [
+    "Kichererbsen",
+    "Zwiebel",
+    "Thunfisch",
+    "Koriander"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/salada-de-grao-de-bico",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "152b8652",
+   "titel": "Rote-Bete-Nudeln",
+   "minuten": 30,
+   "zutaten": [
+    "Bandnudeln",
+    "Rote Bete",
+    "Rote-Bete-Saft",
+    "Haselnusskerne"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/rote-bete-nudeln",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "185d431e",
+   "titel": "Zucchini-Spaghetti mit Pilzsauce",
+   "minuten": null,
+   "zutaten": [
+    "Mandelmus",
+    "Pilze",
+    "Zucchini"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2014/03/zucchini-spaghetti-mit-pilzsauce-basisch-vegan-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "1964c467",
+   "titel": "Kachumber",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Tomaten",
+    "Chilischoten",
+    "Minze"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kachumber",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "19e213e9",
+   "titel": "Gemüserösti",
+   "minuten": 30,
+   "zutaten": [
+    "Kartoffeln",
+    "Zucchini",
+    "Lauchzwiebeln",
+    "Petersilie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gemseroesti-mit-ziegenkaese",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "1a9bcf9d",
+   "titel": "Buchweizenblini",
+   "minuten": null,
+   "zutaten": [
+    "Radieschen",
+    "Sauerrahm",
+    "Hefe",
+    "Buchweizen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/buchweizenblini-mit-dillrahm-und-radieschen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "1cd11b2a",
+   "titel": "Kür.Biss gebacken",
+   "minuten": null,
+   "zutaten": [
+    "Kürbis"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2014/11/kuer-biss-gebacken-basisch-vegan-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "21254766",
+   "titel": "Pink Waldorfsalat",
+   "minuten": 20,
+   "zutaten": [
+    "Rote Bete",
+    "Äpfel",
+    "Naturjoghurt",
+    "Knollensellerie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/pink-waldorfsalat-mit-home-made-mayo",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "2cd1d74f",
+   "titel": "Knusprige Leinsamen Pizza",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Leinsamen",
+    "Oliven"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/basisch-knusprige-leinsamen-pizza-rezept/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "322c954a",
+   "titel": "Geröstete Möhren",
+   "minuten": null,
+   "zutaten": [
+    "Möhren",
+    "Knoblauchzehen",
+    "Bio-Zitrone",
+    "Koriander"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/geroestete-moehren-mit-chermoula",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "35b8eedd",
+   "titel": "Aloo Chaat",
+   "minuten": null,
+   "zutaten": [
+    "Kartoffeln",
+    "Chilischoten",
+    "Zwiebel",
+    "Koriander"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/aloo-chaat",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "36807182",
+   "titel": "basische Käsesauce für ein veganes Raclette",
+   "minuten": null,
+   "zutaten": [
+    "Kartoffeln",
+    "Zwiebel",
+    "Knoblauchzehen",
+    "Möhren"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/basische-kaesesauce-fuer-veganes-raclette/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "3c844bf2",
+   "titel": "Mairübchen Schnitzel mit Avocado-Mayonnaise",
+   "minuten": null,
+   "zutaten": [
+    "Mairübchen",
+    "Avocado",
+    "Kürbiskerne",
+    "Sesam"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/mairuebchen-schnitzel-mit-avocado-mayonnaise/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "4386d9c9",
+   "titel": "Spargel-Erdbeer-Salat",
+   "minuten": 30,
+   "zutaten": [
+    "Erdbeeren",
+    "Fenchel",
+    "Blattsalate"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/spargel-erdbeer-salat",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "43b96041",
+   "titel": "Vegane Pho",
+   "minuten": 50,
+   "zutaten": [
+    "Zwiebel",
+    "Kardamomkapsel",
+    "Sternanis",
+    "Zitronengras"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/vegane-pho",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "44ceb5ae",
+   "titel": "Knusprige Fächerkartoffeln vom Blech",
+   "minuten": null,
+   "zutaten": [
+    "Kartoffeln",
+    "Bohnen",
+    "Knoblauchzehe",
+    "Petersilie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/faecherkartoffeln",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "4b49bada",
+   "titel": "Mandu",
+   "minuten": 75,
+   "zutaten": [
+    "Teigblätter",
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Tofu"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/mandu-mit-tofu-pilz-fuellung",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "4d4617ce",
+   "titel": "Warmer Hummus",
+   "minuten": 35,
+   "zutaten": [
+    "Kichererbsen",
+    "Champignons",
+    "Knoblauchzehen",
+    "Frühlingszwiebeln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/warmer-hummus-mit-geschmorten-pilzen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "4fd927c1",
+   "titel": "Grünes Thai–Spargel–Curry",
+   "minuten": null,
+   "zutaten": [
+    "Kokosmilch",
+    "Jasminreis",
+    "Thai–Spargel",
+    "Zucchini"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gruenes-thai-spargel-curry",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "52866789",
+   "titel": "Grünkernbolognese",
+   "minuten": null,
+   "zutaten": [
+    "Tomaten",
+    "Pasta",
+    "Lauch",
+    "Staudensellerie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gruenkernbolognese",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "55867d06",
+   "titel": "Aloo baingan",
+   "minuten": null,
+   "zutaten": [
+    "Auberginen",
+    "Tomaten",
+    "Kartoffeln",
+    "Zwiebeln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/aloo-baingan",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "55fc1e94",
+   "titel": "Gemüse-Pakoras",
+   "minuten": null,
+   "zutaten": [
+    "Gemüse",
+    "Knoblauchzehe",
+    "Chilischoten",
+    "Ingwer"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gemuese-pakoras",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "58d993d6",
+   "titel": "Tomatencrumble",
+   "minuten": null,
+   "zutaten": [
+    "Tomaten",
+    "Ziegenfrischkäse",
+    "Crème fraîche",
+    "Oliven"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/tomatencrumble-auf-ziegenkaesecreme",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "58e40993",
+   "titel": "Suppe mit Süßkartoffeln, Kartoffeln und Karotten",
+   "minuten": null,
+   "zutaten": [
+    "Karotten",
+    "Kartoffeln",
+    "Süßkartoffeln"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2014/03/suppe-mit-suesskartoffeln-kartoffeln-und-karotten-basisch-vegan-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "5b9fdcaa",
+   "titel": "Bohnen-Artischocken-Salat",
+   "minuten": null,
+   "zutaten": [
+    "Dicke Bohnen",
+    "Bohnen",
+    "Frühlingszwiebeln",
+    "Knoblauchzehen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/bohnen-artischocken-salat",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "5e48082b",
+   "titel": "Kadai Paneer",
+   "minuten": 35,
+   "zutaten": [
+    "Tomaten",
+    "Paneer",
+    "Chilischoten",
+    "Kardamomkapseln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kadai-paneer",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "605115b7",
+   "titel": "Brokkoli Püree mit Rettich Schnitzel",
+   "minuten": null,
+   "zutaten": [
+    "Brokkoli-Röschen",
+    "Kartoffeln",
+    "Rettich",
+    "Nüsse & Kerne"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/brokkoli-pueree-mit-rettich-schnitzel/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "6440cc6a",
+   "titel": "Blumenkohlsuppe",
+   "minuten": 40,
+   "zutaten": [
+    "Blumenkohl",
+    "Zwiebel",
+    "Knoblauchzehen",
+    "Dill"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/blumenkohlsuppe-mit-granatapfelpesto",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "659e71d1",
+   "titel": "Uttapam",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Koriander",
+    "Naturjogurt",
+    "Weizengrieß"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/uttapam",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "6f25641f",
+   "titel": "Grüne Stulle",
+   "minuten": null,
+   "zutaten": [
+    "TK-Erbsen",
+    "Minigurke",
+    "Salatblätter"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gruene-stulle",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "70c32f6f",
+   "titel": "Lauch in Kokos",
+   "minuten": null,
+   "zutaten": [
+    "Kokosmilch",
+    "Lauch"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2016/04/lauch-in-kokos-vegan-basisch-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "7473265b",
+   "titel": "Gefüllte Salatblätter",
+   "minuten": 30,
+   "zutaten": [
+    "Weißkohl",
+    "Schalotten",
+    "Knoblauchzehen",
+    "Chicoree"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gefuellte-salatblaetter",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "74a003a5",
+   "titel": "Kürbis Fries mit creamy Mais Sauce",
+   "minuten": null,
+   "zutaten": [
+    "Hokkaido Kürbis",
+    "Kokosjoghurt",
+    "Knoblauchzehen",
+    "Mais"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/kuerbis-fries-mit-creamy-mais-sauce/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "76634fff",
+   "titel": "Arroz de marisco",
+   "minuten": 45,
+   "zutaten": [
+    "Fischfond",
+    "Riesengarnelen",
+    "Miesmuscheln",
+    "Rundkornreis"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/arroz-de-marisco",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "76ca02b3",
+   "titel": "Käsefondue",
+   "minuten": null,
+   "zutaten": [
+    "Gruyère",
+    "Vacherin Fribourgeoi",
+    "Weißwein",
+    "Knoblauchzehe"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kaesefondue-moiti-moiti",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "7b918ec0",
+   "titel": "Vierländer Tomatensuppe",
+   "minuten": null,
+   "zutaten": [
+    "Tomaten",
+    "Zwiebel",
+    "Knoblauchzehen",
+    "Buchweizen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/vierlaender-tomatensuppe",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "840d2a6a",
+   "titel": "Kidneybohnen-Bratlinge",
+   "minuten": null,
+   "zutaten": [
+    "Kidneybohnen"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2020/03/kidneybohnen-bratlinge-glutenfrei-vegetarisch-vegan/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "95d73aa9",
+   "titel": "Kürbis-Tajine",
+   "minuten": null,
+   "zutaten": [
+    "Hokkaido-Kürbis",
+    "Kartoffeln",
+    "Tomaten",
+    "Zwiebel"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kuerbis-tajine-mit-tfaya",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "9753e1a9",
+   "titel": "Chicoree",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Kohlrabi",
+    "Chicoree"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/chicoree-mit-asia-wildreis-fuellung",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "97e1211a",
+   "titel": "Pain bagnat",
+   "minuten": null,
+   "zutaten": [
+    "Eier",
+    "Salatblätter",
+    "Zwiebel",
+    "Tomaten"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/pain-bagnat",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "98a3ac80",
+   "titel": "Salat mit Birne",
+   "minuten": 15,
+   "zutaten": [
+    "Blattsalate",
+    "Birnen",
+    "Ziegenkäse",
+    "Walnusskerne"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/salat-mit-birne-walnuss-vinaigrette-und-ziegenkaese",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "a17ccfb4",
+   "titel": "Sauerkraut-Kartoffel-Suppe",
+   "minuten": 30,
+   "zutaten": [
+    "Kartoffeln",
+    "Sauerkraut",
+    "Zwiebel",
+    "Karotte"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/sauerkraut-kartoffel-suppe",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "a1b1bd0d",
+   "titel": "Tofu Tikka Masala",
+   "minuten": 25,
+   "zutaten": [
+    "Tofu",
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Chilischote"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/tofu-tikka-masala",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "a33cdeee",
+   "titel": "Pilzschnitzelchen",
+   "minuten": 45,
+   "zutaten": [
+    "Kartoffeln",
+    "Austernpilze",
+    "Zwiebel",
+    "Minigurke"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/pilzschnitzelchen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "a420f076",
+   "titel": "Peixinhos da Horta",
+   "minuten": 40,
+   "zutaten": [
+    "Gartenbohnen",
+    "Zitronenscheiben",
+    "Sojamilch",
+    "Bio-Zitronenschale"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/peixinhos-da-horta",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "aa6cb84e",
+   "titel": "Buchweizenpasta mit Avocadosauce und karamellisierter Birne",
+   "minuten": null,
+   "zutaten": [
+    "Buchweizenpasta",
+    "Birne",
+    "Avocado",
+    "Knoblauchzehe"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/buchweizenpasta-mit-avocadosauce-und-birnenspalten/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "b4602eec",
+   "titel": "Tosta mista",
+   "minuten": 10,
+   "zutaten": [
+    "Weißbrot",
+    "Käse",
+    "Chips"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/tosta-mista",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "b8217f86",
+   "titel": "Linsen-Maultaschen",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Karotte",
+    "Petersilienwurzel",
+    "Petersilie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/linsen-maultaschen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "ba48fb82",
+   "titel": "grüner und weißer Spargel – Zwei Rezepte",
+   "minuten": null,
+   "zutaten": [
+    "Spargel",
+    "Zwiebel",
+    "Zitronenscheiben",
+    "Knoblauchzehe"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/gruener-und-weisser-spargel/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "bdd9bca5",
+   "titel": "Bulgursalat",
+   "minuten": null,
+   "zutaten": [
+    "Cherrytomaten",
+    "Salatgurke",
+    "Zwiebel",
+    "Petersilie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/bulgursalat-mit-feta-und-granatapfel",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "bec49145",
+   "titel": "1-2-3 Rote Beete Suppe",
+   "minuten": null,
+   "zutaten": [
+    "Apfel",
+    "Rote Beete"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2016/09/1-2-3-rote-beete-suppe-vegan-glutenfrei-basisch/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "c1810fae",
+   "titel": "Paprika-Kartoffel-Kokospfanne",
+   "minuten": null,
+   "zutaten": [
+    "Karotten",
+    "Kartoffeln",
+    "Kokosmilch"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2014/07/paprika-kartoffel-kokospfanne-vegan-basisch-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "c19e9b25",
+   "titel": "Bauernpfanne ohne Bauern",
+   "minuten": null,
+   "zutaten": [
+    "Kartoffeln",
+    "Zucchini"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2015/03/bauernpfanne-ohne-bauern-basisch-vegan-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "c6aa0252",
+   "titel": "Muhammara",
+   "minuten": 25,
+   "zutaten": [
+    "Knoblauchzehen",
+    "Walnusskerne",
+    "Semmelbrösel",
+    "Tomatenmark"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/muhammara-paprika-walnuss-paste",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "c7046a26",
+   "titel": "Grünes Spargelgratin",
+   "minuten": null,
+   "zutaten": [
+    "Spargel",
+    "Crème fraîche",
+    "Bergkäse",
+    "Bio-Zitronenschale"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gruenes-spargelgratin",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "d9189b96",
+   "titel": "Süßkartoffel-Pfanne",
+   "minuten": 20,
+   "zutaten": [
+    "Süßkartoffeln",
+    "Frühlingszwiebeln",
+    "Knoblauchzehe",
+    "Crème fraîche"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/suesskartoffel-pfanne",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "ddde371f",
+   "titel": "Wok quer durch den Kühlschrank",
+   "minuten": null,
+   "zutaten": [
+    "Kokosmilch",
+    "Reis"
+   ],
+   "quelle": "freiraumfrau.de",
+   "url": "https://kochblog.freiraumfrau.de/2014/09/wok-quer-durch-den-kuehlschrank-basisch-vegan-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "e3ca08d9",
+   "titel": "Buchweizensalat",
+   "minuten": null,
+   "zutaten": [
+    "Granatapfel",
+    "Zwiebel",
+    "Rote Bete",
+    "Apfel"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/buchweizensalat",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "e4bbe796",
+   "titel": "Knusprige Blumenkohlwings",
+   "minuten": null,
+   "zutaten": [
+    "Blumenkohl",
+    "Pflanzenmilch",
+    "Weizen",
+    "Cornflakes"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/knusprige-blumenkohlwings-mit-suess-scharfer-chilisauce",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "e9663a8b",
+   "titel": "Banh Xeo",
+   "minuten": null,
+   "zutaten": [
+    "Bratfilets Japanisch",
+    "Knoblauchzehe",
+    "Kopfsalatblätter",
+    "Kokosmilch"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/banh-xeo",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "ed755652",
+   "titel": "Bärlauchspätzle",
+   "minuten": 35,
+   "zutaten": [
+    "Zwiebeln",
+    "Taifun Tofu Bärlauch",
+    "Bärlauch",
+    "Butter"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/baerlauchspaetzle-mit-baerlauch-bratfilets",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "f0f6e4bb",
+   "titel": "Spaghetti Carbonara",
+   "minuten": 25,
+   "zutaten": [
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Petersilie",
+    "Pflanzensahne"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/vegane-spaghetti-carbonara",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "f2b685ef",
+   "titel": "Italienisches Süßlupinenrisotto",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Knoblauchzehen",
+    "Zucchini",
+    "Frühlingslauch"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/italienisches-suesslupinenrisotto/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "fc217359",
+   "titel": "Marinierte Karotten",
+   "minuten": null,
+   "zutaten": [
+    "Joghurt",
+    "Karotten",
+    "Haferkörner",
+    "Haselnusskerne"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/marinierte-karotten-mit-labneh",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "fd2e8a38",
+   "titel": "Linsen Quiche ohne Boden",
+   "minuten": null,
+   "zutaten": [
+    "Mandelmilch",
+    "Kartoffeln",
+    "Berglinsen",
+    "Stangenlauch"
+   ],
+   "quelle": "basenreich-vegan.de",
+   "url": "https://basenreich-vegan.de/linsen-quiche-ohne-boden/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  }
+ ]
+}
