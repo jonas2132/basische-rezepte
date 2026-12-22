@@ -1,7 +1,7 @@
 {
  "version": 1,
- "stand": "2026-12-22T11:14:04.604Z",
- "anzahl": 66,
+ "stand": "2026-12-22T11:35:09.920Z",
+ "anzahl": 99,
  "rezepte": [
   {
    "id": "010cf08a",
@@ -19,6 +19,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "03a2ff08",
+   "titel": "Gemüse-Paella",
+   "minuten": 60,
+   "zutaten": [
+    "Erbsen",
+    "Riesengarnelen",
+    "Risotto",
+    "Zwiebel"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gemuese-paella-mit-garnelen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "0e46e9ab",
    "titel": "Kichererbsensalat",
    "minuten": null,
@@ -30,6 +45,35 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/salada-de-grao-de-bico",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "131020cb",
+   "titel": "Wirsingsalat",
+   "minuten": 30,
+   "zutaten": [
+    "Wirsing",
+    "Schnittlauch",
+    "Dill",
+    "Knoblauchzehen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/wirsingsalat-mit-bergkaese-und-geroestetem-brot",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "141e190b",
+   "titel": "Wildkohl-Chips",
+   "minuten": 10,
+   "zutaten": [
+    "Wildkohl",
+    "Erdnussbutter",
+    "Sojasauce"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/knusprige-wildkohl-chips",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -120,6 +164,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "1f50b8a7",
+   "titel": "Grüne Shakshuka",
+   "minuten": null,
+   "zutaten": [
+    "Spinat",
+    "Kichererbsen",
+    "Fenchel",
+    "Staudensellerie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gruene-shakshuka-mit-kichererbsen-und-feta",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "21254766",
    "titel": "Pink Waldorfsalat",
    "minuten": 20,
@@ -131,6 +190,51 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/pink-waldorfsalat-mit-home-made-mayo",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "2502c404",
+   "titel": "Burrata",
+   "minuten": 15,
+   "zutaten": [
+    "Knoblauchzehe",
+    "Bio-Zitrone",
+    "Salatblätter",
+    "Kugeln Burrata"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/burrata-mit-weissen-bohnen-salat-und-olivenvinaigrette",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "26e2db31",
+   "titel": "Wirsingwraps",
+   "minuten": null,
+   "zutaten": [
+    "Wirsingblätter",
+    "Grapefruits",
+    "Möhre",
+    "Lauchzwiebeln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/wirsingwraps-mit-graupenfuellung",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "2a4f6968",
+   "titel": "Fenchelgranité",
+   "minuten": 40,
+   "zutaten": [
+    "Fenchel",
+    "Minzeblätter",
+    "Aprikosen",
+    "Joghurt"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/fenchelgranite-mit-aprikosen",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -195,6 +299,50 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "3695035c",
+   "titel": "Casonsei",
+   "minuten": 75,
+   "zutaten": [
+    "Eier",
+    "Rote Bete",
+    "Schalotte",
+    "Frischkäse"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/casonsei",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "38c97a2f",
+   "titel": "Salatrollen",
+   "minuten": 60,
+   "zutaten": [
+    "Knoblauchzehe",
+    "Ingwer",
+    "Karotte",
+    "Mini-Gurke"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/salatrollen-mit-cashewdip",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "3a1d54bc",
+   "titel": "Gegrillter Fenchel",
+   "minuten": 20,
+   "zutaten": [
+    "Calamaretti",
+    "Fenchelpesto",
+    "Basilikumblättchen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gegrillter-fenchel-mit-calamaretti",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "3c844bf2",
    "titel": "Mairübchen Schnitzel mit Avocado-Mayonnaise",
    "minuten": null,
@@ -206,6 +354,66 @@
    ],
    "quelle": "basenreich-vegan.de",
    "url": "https://basenreich-vegan.de/mairuebchen-schnitzel-mit-avocado-mayonnaise/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "3d09af30",
+   "titel": "Asia-Linsensalat",
+   "minuten": null,
+   "zutaten": [
+    "Linsen",
+    "Knoblauchzehen",
+    "Zwiebel",
+    "Frühlingszwiebeln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/asia-linsensalat",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "3d474bca",
+   "titel": "Erdbeertarte",
+   "minuten": null,
+   "zutaten": [
+    "Milch",
+    "Erdbeeren",
+    "Eigelbe",
+    "Butter"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/erdbeertarte-mit-vanillecreme",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "3d639675",
+   "titel": "Sellerie-Cremesuppe",
+   "minuten": 45,
+   "zutaten": [
+    "Knollensellerie",
+    "Schalotten",
+    "Jakobsmuscheln",
+    "Sahne"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/sellerie-vanille-cremesuppe",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "417222cf",
+   "titel": "Zucchini-Päckchen",
+   "minuten": 30,
+   "zutaten": [
+    "Knoblauchzehen",
+    "Zucchini",
+    "Ziegenkäsetaler",
+    "Kirschtomaten"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/zucchini-kaese-paeckchen-vom-grill",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -250,6 +458,36 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/faecherkartoffeln",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "477560b6",
+   "titel": "Fencheltarte",
+   "minuten": null,
+   "zutaten": [
+    "Fenchel",
+    "Sahne",
+    "Blätterteig",
+    "Knoblauchzehen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/fencheltarte-mit-ziegenkaese",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "4913cfab",
+   "titel": "Schnelle Bratnudeln",
+   "minuten": 25,
+   "zutaten": [
+    "Mienudeln",
+    "Brokkoli",
+    "Zucchini",
+    "Knoblauchzehen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/schnelle-bratnudeln-mit-gruenem-gemuese",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -310,6 +548,21 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/gruenkernbolognese",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "5428e911",
+   "titel": "Scharfer Coleslaw",
+   "minuten": null,
+   "zutaten": [
+    "Rot",
+    "Radieschen",
+    "Möhre",
+    "Koriander"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/scharfer-coleslaw-mit-ingwer-und-cashews",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -418,6 +671,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "63f1251a",
+   "titel": "Geschmorter Rotkohl",
+   "minuten": null,
+   "zutaten": [
+    "Rotkohl",
+    "Holundersaft",
+    "Zwiebel",
+    "Pimentkörner"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/geschmorter-rotkohl-mit-haselnussspaetzle-und-maronen",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "6440cc6a",
    "titel": "Blumenkohlsuppe",
    "minuten": 40,
@@ -471,6 +739,21 @@
    ],
    "quelle": "freiraumfrau.de",
    "url": "https://kochblog.freiraumfrau.de/2016/04/lauch-in-kokos-vegan-basisch-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "746b26f9",
+   "titel": "Bûche de Noël",
+   "minuten": 75,
+   "zutaten": [
+    "Eier",
+    "Milch",
+    "Eigelb",
+    "Zartbitter-Kuvertüre"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/buche-de-noel-au-chocolat",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -535,6 +818,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "77c86974",
+   "titel": "Brombeer-Crostata",
+   "minuten": null,
+   "zutaten": [
+    "Brombeeren",
+    "Magerquark",
+    "Eigelb",
+    "Butter"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/brombeer-crostata",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "7b918ec0",
    "titel": "Vierländer Tomatensuppe",
    "minuten": null,
@@ -573,6 +871,21 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/kuerbis-tajine-mit-tfaya",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "97349277",
+   "titel": "Fencheltabouleh",
+   "minuten": null,
+   "zutaten": [
+    "Zwiebel",
+    "Fenchel",
+    "Minze",
+    "Bio-Zitronen"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/fencheltabouleh-mit-gebratenen-pfirsichen",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -622,6 +935,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "9cc398b2",
+   "titel": "Wildkohl-Salat",
+   "minuten": 20,
+   "zutaten": [
+    "Ciabatta",
+    "Orangen",
+    "Büffelmozzarella",
+    "Wildkohl"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/wildkohl-salat-mit-orangen-und-mozzarella",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "a17ccfb4",
    "titel": "Sauerkraut-Kartoffel-Suppe",
    "minuten": 30,
@@ -637,6 +965,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "a188e50e",
+   "titel": "Gazpacho",
+   "minuten": 30,
+   "zutaten": [
+    "Tomaten",
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Erdbeeren"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/erdbeer-tomaten-gazpacho",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "a1b1bd0d",
    "titel": "Tofu Tikka Masala",
    "minuten": 25,
@@ -648,6 +991,21 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/tofu-tikka-masala",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "a2cf6706",
+   "titel": "Fenchelpesto",
+   "minuten": null,
+   "zutaten": [
+    "Bio-Limette",
+    "Knoblauchzehe",
+    "Fenchelstängel",
+    "Cashewkerne"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/fenchelpesto-aus-fenchelgruen",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -741,6 +1099,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "bbebbff6",
+   "titel": "Allgäuer Käsesuppe",
+   "minuten": 35,
+   "zutaten": [
+    "Brezeln",
+    "Frühlingszwiebeln",
+    "Knoblauchzehen",
+    "Allgäuer Emmentaler"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/allgauer-kasesuppe-mit-brezelchips",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "bdd9bca5",
    "titel": "Bulgursalat",
    "minuten": null,
@@ -796,6 +1169,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "c20fdff8",
+   "titel": "Weißkohleintopf",
+   "minuten": 50,
+   "zutaten": [
+    "Weißkohl",
+    "Zwiebel",
+    "Knoblauchzehen",
+    "Kartoffeln"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/weisskohleintopf-mit-polentanocken",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "c6aa0252",
    "titel": "Muhammara",
    "minuten": 25,
@@ -826,6 +1214,50 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "c94a583a",
+   "titel": "Pilz-Carpaccio",
+   "minuten": 20,
+   "zutaten": [
+    "Pilze",
+    "Petersilie",
+    "Basilikum"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/pilz-carpaccio",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "d5bac090",
+   "titel": "Hachis parmentier",
+   "minuten": null,
+   "zutaten": [
+    "Pastinaken",
+    "Kartoffeln",
+    "Champignons",
+    "Rosenkohl"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/hachis-parmentier-vegetarisch",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "d8e1d947",
+   "titel": "Ofengerösteter Rotkohl",
+   "minuten": 45,
+   "zutaten": [
+    "Süßkartoffeln",
+    "Rotkohl",
+    "Bio-Orange",
+    "Joghurt"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/ofengeroesteter-rotkohl-mit-suesskartoffelpueree-und-tahinsauce",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "d9189b96",
    "titel": "Süßkartoffel-Pfanne",
    "minuten": 20,
@@ -841,6 +1273,21 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "da1fef5d",
+   "titel": "Knödeltris",
+   "minuten": 60,
+   "zutaten": [
+    "Brötchen",
+    "Zwiebel",
+    "Eier",
+    "Knoblauchzehe"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/suedtiroler-knoedeltris",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
    "id": "ddde371f",
    "titel": "Wok quer durch den Kühlschrank",
    "minuten": null,
@@ -850,6 +1297,36 @@
    ],
    "quelle": "freiraumfrau.de",
    "url": "https://kochblog.freiraumfrau.de/2014/09/wok-quer-durch-den-kuehlschrank-basisch-vegan-glutenfrei/",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "e1635bb0",
+   "titel": "Hirsesalat",
+   "minuten": null,
+   "zutaten": [
+    "Halloumi",
+    "Zwiebel",
+    "Fenchel",
+    "Minze"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/hirsesalat-mit-fenchel-aprikosen-und-halloumi",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "e1ef536e",
+   "titel": "Schwarze-Bohnen-Burger",
+   "minuten": null,
+   "zutaten": [
+    "Bohnen",
+    "Zwiebel",
+    "Knoblauchzehe",
+    "Petersilie"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/schwarze-bohnen-burger-mit-harissa-mayonnaise",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
@@ -895,6 +1372,21 @@
    ],
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/banh-xeo",
+   "gefunden": "2026-12-22",
+   "geprueft": "2026-12-22"
+  },
+  {
+   "id": "eb7073c8",
+   "titel": "Asia-Nudeln",
+   "minuten": 20,
+   "zutaten": [
+    "Knoblauchzehen",
+    "Instant Mie-Nudeln",
+    "Wildkohl",
+    "Kürbis"
+   ],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/asia-wildkohl-nudeln-mit-kuerbis",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
   },
