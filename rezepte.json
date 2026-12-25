@@ -1,8 +1,18 @@
 {
  "version": 1,
- "stand": "2026-12-24T10:02:58.444Z",
- "anzahl": 165,
+ "stand": "2026-12-25T10:07:10.198Z",
+ "anzahl": 198,
  "rezepte": [
+  {
+   "id": "00034468",
+   "titel": "Steckrüben im Salzbett",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/steckrueben-im-salzbett",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
   {
    "id": "010cf08a",
    "titel": "Sommerrollen",
@@ -47,6 +57,26 @@
    "url": "https://www.veggielicious.de/rezepte/gemuese-paella-mit-garnelen",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-23"
+  },
+  {
+   "id": "03ac7fd2",
+   "titel": "Grüne Pancakes mit Burrata und Erbsen",
+   "minuten": 45,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/pancakes-marinierte-erbsen",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "063cd1f6",
+   "titel": "Kartoffelsalat mit grünem Spargel und Kräuterdip",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kartoffelsalat-mit-gruenem-spargel",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "06f37a47",
@@ -119,6 +149,16 @@
    "url": "https://www.veggielicious.de/rezepte/auberginenaufstrich-mit-linsen-und-koriander",
    "gefunden": "2026-12-23",
    "geprueft": "2026-12-23"
+  },
+  {
+   "id": "0fe20704",
+   "titel": "Mangold-Linsen-Suppe",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/mangold-linsen-suppe",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "131020cb",
@@ -207,6 +247,16 @@
    "url": "https://www.veggielicious.de/rezepte/kachumber",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-23"
+  },
+  {
+   "id": "19d3e63a",
+   "titel": "Eingelegte Artischocken in Olivenöl",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/eingelegte-artischocken",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "19e213e9",
@@ -431,6 +481,16 @@
    "geprueft": "2026-12-24"
   },
   {
+   "id": "2b9bd0f8",
+   "titel": "Grüne Erbsen-Pancakes",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/erbsen-pankakes",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "2cd1d74f",
    "titel": "Knusprige Leinsamen Pizza",
    "minuten": null,
@@ -459,6 +519,16 @@
    "url": "https://www.veggielicious.de/rezepte/fladenbrote-kichererbsenmash-tomaten-koriandersauc",
    "gefunden": "2026-12-23",
    "geprueft": "2026-12-23"
+  },
+  {
+   "id": "302eff7b",
+   "titel": "Violetter Spargel mit Salzzitrone und Tomaten",
+   "minuten": 20,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gebratener-spargel-mit-salzzitrone",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "322c954a",
@@ -533,7 +603,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/casonsei",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "37aa80c9",
@@ -562,7 +632,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/salatrollen-mit-cashewdip",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "3a1d54bc",
@@ -576,7 +646,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/gegrillter-fenchel-mit-calamaretti",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "3c844bf2",
@@ -591,7 +661,7 @@
    "quelle": "basenreich-vegan.de",
    "url": "https://basenreich-vegan.de/mairuebchen-schnitzel-mit-avocado-mayonnaise/",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "3ce1c918",
@@ -620,7 +690,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/asia-linsensalat",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "3d474bca",
@@ -635,7 +705,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/erdbeertarte-mit-vanillecreme",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "3d639675",
@@ -650,7 +720,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/sellerie-vanille-cremesuppe",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "3def4034",
@@ -695,7 +765,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/zucchini-kaese-paeckchen-vom-grill",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "4386d9c9",
@@ -709,7 +779,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/spargel-erdbeer-salat",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "43b96041",
@@ -724,7 +794,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/vegane-pho",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-25"
   },
   {
    "id": "44ceb5ae",
@@ -812,6 +882,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "4d89d29e",
+   "titel": "Grüne Spargel-Gazpacho mit Wildkräutern",
+   "minuten": 25,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gruene-spargel-gazpacho",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "4fd927c1",
    "titel": "Grünes Thai–Spargel–Curry",
    "minuten": null,
@@ -855,6 +935,16 @@
    "url": "https://www.veggielicious.de/rezepte/rote-bete-knoedel",
    "gefunden": "2026-12-24",
    "geprueft": "2026-12-24"
+  },
+  {
+   "id": "524af955",
+   "titel": "Steckrüben-Käse-Auflauf",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/steckrueben-kaese-auflauf",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "52866789",
@@ -947,6 +1037,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "575b4f83",
+   "titel": "Crostata mit Pilzen",
+   "minuten": 60,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/crostata-mit-pilzen",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "588200b1",
    "titel": "Bibimbap",
    "minuten": null,
@@ -1004,6 +1104,16 @@
    "url": "https://www.veggielicious.de/rezepte/ofengeroestete-rote-bete",
    "gefunden": "2026-12-24",
    "geprueft": "2026-12-24"
+  },
+  {
+   "id": "5af63201",
+   "titel": "Maronencremesuppe mit Apfel",
+   "minuten": 35,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/maronencremesuppe",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "5b914668",
@@ -1181,6 +1291,26 @@
    "geprueft": "2026-12-24"
   },
   {
+   "id": "6b2b03bd",
+   "titel": "Topinamburfladen",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/topinamburfladen",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "6b3a331a",
+   "titel": "Avocadomus mit Rote-Bete-Chips und Salat",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/avocadomus-mit-salat",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "6f25641f",
    "titel": "Grüne Stulle",
    "minuten": null,
@@ -1292,6 +1422,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "75a514ae",
+   "titel": "Rösti mit Spargel",
+   "minuten": 35,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/roesti-mit-spargel-avocado-salat",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "76634fff",
    "titel": "Arroz de marisco",
    "minuten": 45,
@@ -1380,6 +1520,16 @@
    "url": "https://www.veggielicious.de/rezepte/vierlaender-tomatensuppe",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
+  },
+  {
+   "id": "7ee70518",
+   "titel": "Asia-Spargel mit Tofu, Ingwer und Sojasauce",
+   "minuten": 20,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/asia-spargel-tofu",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "840d2a6a",
@@ -1613,6 +1763,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "a1055bc7",
+   "titel": "Polentapizza mit Mangold",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/polentapizza-mit-mangold-und-gorgonzola",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "a17ccfb4",
    "titel": "Sauerkraut-Kartoffel-Suppe",
    "minuten": 30,
@@ -1673,6 +1833,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "a33402b8",
+   "titel": "Artischocken zum Dippen",
+   "minuten": 45,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/artischocken-mit-sauce-gribiche-und-vinaigrette",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "a33cdeee",
    "titel": "Pilzschnitzelchen",
    "minuten": 45,
@@ -1703,6 +1873,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "a5620d1d",
+   "titel": "Gefüllte Zucchiniblüten mit Ricotta",
+   "minuten": 45,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gefuellte-zucchiniblten",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "a5fcc5b2",
    "titel": "Vegane Laugenknödel",
    "minuten": 60,
@@ -1718,6 +1898,26 @@
    "geprueft": "2026-12-24"
   },
   {
+   "id": "a65e0bde",
+   "titel": "Steckrübensalat mit Erdnüssen und Koriander",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/steckruebensalat",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "a7f8dc7f",
+   "titel": "Aloo Paratha",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/aloo-paratha",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "aa6cb84e",
    "titel": "Buchweizenpasta mit Avocadosauce und karamellisierter Birne",
    "minuten": null,
@@ -1731,6 +1931,36 @@
    "url": "https://basenreich-vegan.de/buchweizenpasta-mit-avocadosauce-und-birnenspalten/",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
+  },
+  {
+   "id": "aaffb77d",
+   "titel": "Mangoldauflauf mit Schafskäse und Korinthen",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/mangoldauflauf-mit-schafskaese",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "ac11b503",
+   "titel": "Gnocchi mit Artischocken",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gnocchi-mit-gebratenen-artischocken",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "adbc4757",
+   "titel": "Mangoldrollen mit Couscousfüllung",
+   "minuten": 45,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/mangoldrollen-mit-tahindip",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "ae2e00db",
@@ -1935,6 +2165,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "c4a41acd",
+   "titel": "No Beef-Teriyaki Bowl mit Jackfruit",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/no-beef-teriyaki-bowl",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "c6aa0252",
    "titel": "Muhammara",
    "minuten": 25,
@@ -2024,6 +2264,36 @@
    "geprueft": "2026-12-23"
   },
   {
+   "id": "cd87c04c",
+   "titel": "Bärlauchrisotto mit gebratenem Fenchel",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/baerlauch-risotto",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "cde3b146",
+   "titel": "Zucchiniblüten-Pizza",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/zucchiniblten-pizza",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "d28125dd",
+   "titel": "Marinierter Lauch mit pochiertem Ei",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/marinierterlauch",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "d5bac090",
    "titel": "Hachis parmentier",
    "minuten": null,
@@ -2039,6 +2309,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "d88e0761",
+   "titel": "Rotkohl, Selleriepüree und Reblochon",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/rotkohl-selleriepueree",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "d8e1d947",
    "titel": "Ofengerösteter Rotkohl",
    "minuten": 45,
@@ -2052,6 +2332,16 @@
    "url": "https://www.veggielicious.de/rezepte/ofengeroesteter-rotkohl-mit-suesskartoffelpueree-und-tahinsauce",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
+  },
+  {
+   "id": "d8ef763d",
+   "titel": "Frühlingsgemüse-Curry mit Spargel",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/fruehlingsgemuese-curry",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "d9189b96",
@@ -2352,6 +2642,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "f3c5788c",
+   "titel": "Marinierte bunte Bete, Joghurt und Pumpernickel",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/bunte-bete-joghurt-und-pumpernickel",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
    "id": "f5d1a671",
    "titel": "Brotsalat",
    "minuten": 30,
@@ -2365,6 +2665,36 @@
    "url": "https://www.veggielicious.de/rezepte/brotsalat-mit-curcuma-tofu",
    "gefunden": "2026-12-23",
    "geprueft": "2026-12-23"
+  },
+  {
+   "id": "f8c9284b",
+   "titel": "Kartoffel-Erbsen-Salat",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kartoffel-erbsen-salat",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "f98bf8e6",
+   "titel": "Spargelsalat mit Ziegenkäse und Mairübchen",
+   "minuten": 25,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/spargelsalat-mit-ziegenkaese",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
+  },
+  {
+   "id": "faac351f",
+   "titel": "Topinamburchips mit Knoblauchmayonnaise",
+   "minuten": 30,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/topinamburchips-mit-knoblauchmayonnaise",
+   "gefunden": "2026-12-25",
+   "geprueft": "2026-12-25"
   },
   {
    "id": "fbf72bb8",
