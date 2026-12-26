@@ -1,7 +1,7 @@
 {
  "version": 1,
- "stand": "2026-12-25T10:07:10.198Z",
- "anzahl": 198,
+ "stand": "2026-12-26T09:39:01.822Z",
+ "anzahl": 211,
  "rezepte": [
   {
    "id": "00034468",
@@ -12,6 +12,16 @@
    "url": "https://www.veggielicious.de/rezepte/steckrueben-im-salzbett",
    "gefunden": "2026-12-25",
    "geprueft": "2026-12-25"
+  },
+  {
+   "id": "009b4b8e",
+   "titel": "Spargel-Pakora",
+   "minuten": 45,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/spargel-pakora-mit-koriandermayonnaise",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "010cf08a",
@@ -159,6 +169,16 @@
    "url": "https://www.veggielicious.de/rezepte/mangold-linsen-suppe",
    "gefunden": "2026-12-25",
    "geprueft": "2026-12-25"
+  },
+  {
+   "id": "12eb7ce7",
+   "titel": "Gegrillter Spargel",
+   "minuten": 60,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gegrillter-spargel-rote-bete-hummus",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "131020cb",
@@ -329,6 +349,16 @@
    "url": "https://kochblog.freiraumfrau.de/2014/11/kuer-biss-gebacken-basisch-vegan-glutenfrei/",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-24"
+  },
+  {
+   "id": "1d46f14f",
+   "titel": "Gemüsenester",
+   "minuten": 45,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/gemuesenester",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "1f50b8a7",
@@ -504,6 +534,16 @@
    "url": "https://basenreich-vegan.de/basisch-knusprige-leinsamen-pizza-rezept/",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-24"
+  },
+  {
+   "id": "2e887a68",
+   "titel": "Ofengetrocknete Tomaten",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/ofengetrocknete-tomaten",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "2ef47bce",
@@ -738,6 +778,16 @@
    "geprueft": "2026-12-24"
   },
   {
+   "id": "3e943d64",
+   "titel": "Tomaten-Crostata",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/tomaten-crostata",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
+  },
+  {
    "id": "406a211a",
    "titel": "Gefüllte Topfenknödel",
    "minuten": null,
@@ -809,7 +859,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/faecherkartoffeln",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "463f1ce1",
@@ -834,7 +884,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/fencheltarte-mit-ziegenkaese",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "4913cfab",
@@ -849,7 +899,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/schnelle-bratnudeln-mit-gruenem-gemuese",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "4b49bada",
@@ -864,7 +914,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/mandu-mit-tofu-pilz-fuellung",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "4d4617ce",
@@ -879,7 +929,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/warmer-hummus-mit-geschmorten-pilzen",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "4d89d29e",
@@ -904,7 +954,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/gruenes-thai-spargel-curry",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "50ed3eca",
@@ -959,7 +1009,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/gruenkernbolognese",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "5428e911",
@@ -974,7 +1024,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/scharfer-coleslaw-mit-ingwer-und-cashews",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "546cf1e3",
@@ -1019,7 +1069,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/aloo-baingan",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "55fc1e94",
@@ -1034,7 +1084,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/gemuese-pakoras",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2026-12-26"
   },
   {
    "id": "575b4f83",
@@ -1630,6 +1680,16 @@
    "geprueft": "2026-12-24"
   },
   {
+   "id": "8dc48484",
+   "titel": "Kürbiskernfalafel",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kuerbiskernfalafel-mit-kuerbiscreme",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
+  },
+  {
    "id": "8f2a3e0d",
    "titel": "Gefüllte Tomaten",
    "minuten": null,
@@ -1761,6 +1821,16 @@
    "url": "https://www.veggielicious.de/rezepte/wildkohl-salat-mit-orangen-und-mozzarella",
    "gefunden": "2026-12-22",
    "geprueft": "2026-12-22"
+  },
+  {
+   "id": "9d1e5dfa",
+   "titel": "Schwarzes Risotto mit Schwarzwurzeln",
+   "minuten": 60,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/schwarzes-risotto-mit-karamellisierten-schwarzwurzeln",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "a1055bc7",
@@ -2037,6 +2107,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "b85cbda1",
+   "titel": "Tomatensalat mit Zitrone und Ziegenkäse",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/tomatensalat-mit-zitronen-und-ziegenkaese",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
+  },
+  {
    "id": "b88aac00",
    "titel": "Artischockenchips",
    "minuten": null,
@@ -2264,6 +2344,16 @@
    "geprueft": "2026-12-23"
   },
   {
+   "id": "cd5f0e8d",
+   "titel": "Blechspargel, Quetschkartoffeln",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/spargel-und-radieschen-vom-blech-mit-quetschkartoffeln",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
+  },
+  {
    "id": "cd87c04c",
    "titel": "Bärlauchrisotto mit gebratenem Fenchel",
    "minuten": 30,
@@ -2292,6 +2382,16 @@
    "url": "https://www.veggielicious.de/rezepte/marinierterlauch",
    "gefunden": "2026-12-25",
    "geprueft": "2026-12-25"
+  },
+  {
+   "id": "d48d13f6",
+   "titel": "Schwarzwurzelsalat",
+   "minuten": 40,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/schwarzwurzelsalat",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "d5bac090",
@@ -2447,6 +2547,16 @@
    "geprueft": "2026-12-22"
   },
   {
+   "id": "e47318ed",
+   "titel": "Bärlauchpesto",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/baerlauchpesto",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
+  },
+  {
    "id": "e4bbe796",
    "titel": "Knusprige Blumenkohlwings",
    "minuten": null,
@@ -2490,6 +2600,16 @@
    "url": "https://www.veggielicious.de/rezepte/gebratene-mandu-mit-sojasauce",
    "gefunden": "2026-12-23",
    "geprueft": "2026-12-23"
+  },
+  {
+   "id": "e79ec010",
+   "titel": "Bärlauch-Maultaschen",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/baerlauch-maultaschen",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "e95ed6de",
@@ -2580,6 +2700,16 @@
    "url": "https://www.veggielicious.de/rezepte/ofengebackene-suesskartoffeln",
    "gefunden": "2026-12-24",
    "geprueft": "2026-12-24"
+  },
+  {
+   "id": "ef436e9b",
+   "titel": "Kürbisschnecken",
+   "minuten": null,
+   "zutaten": [],
+   "quelle": "veggielicious.de",
+   "url": "https://www.veggielicious.de/rezepte/kuerbisschnecken",
+   "gefunden": "2026-12-26",
+   "geprueft": "2026-12-26"
   },
   {
    "id": "f0f6e4bb",
