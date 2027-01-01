@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-31T10:27:13.112Z",
+ "stand": "2027-01-01T10:51:18.948Z",
  "anzahl": 211,
  "rezepte": [
   {
@@ -36,7 +36,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/vegane-sommerrollen",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-23"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "01f4e931",
@@ -2544,7 +2544,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/buchweizensalat",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "e47318ed",
@@ -2569,7 +2569,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/knusprige-blumenkohlwings-mit-suess-scharfer-chilisauce",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "e4e47dce",
@@ -2639,7 +2639,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/banh-xeo",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "eb7073c8",
@@ -2654,7 +2654,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/asia-wildkohl-nudeln-mit-kuerbis",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "ed755652",
@@ -2669,7 +2669,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/baerlauchspaetzle-mit-baerlauch-bratfilets",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "ed9dd4e7",
@@ -2724,7 +2724,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/vegane-spaghetti-carbonara",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "f104af78",
@@ -2769,7 +2769,7 @@
    "quelle": "basenreich-vegan.de",
    "url": "https://basenreich-vegan.de/italienisches-suesslupinenrisotto/",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "f3c5788c",
@@ -2854,7 +2854,7 @@
    "quelle": "veggielicious.de",
    "url": "https://www.veggielicious.de/rezepte/marinierte-karotten-mit-labneh",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   },
   {
    "id": "fd0269ae",
@@ -2879,7 +2879,7 @@
    "quelle": "basenreich-vegan.de",
    "url": "https://basenreich-vegan.de/linsen-quiche-ohne-boden/",
    "gefunden": "2026-12-22",
-   "geprueft": "2026-12-22"
+   "geprueft": "2027-01-01"
   }
  ]
 }
